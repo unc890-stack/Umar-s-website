@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drumarnawaz.com/sitemap.xml
+Sitemap: https://www.drumarnawaz.com/sitemap.xml
