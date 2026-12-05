@@ -1052,3 +1052,28 @@ nav .btn{min-height:40px;padding:8px 20px;font-size:15px}
   .portrait::before{display:none}
   .qual span{line-height:1.45;display:block}
 }
+
+/* Feedback & testimonials layer */
+.field[hidden],section[hidden]{display:none!important}
+.fb-card{max-width:780px;margin:0 auto}
+.fb-choice{display:flex;gap:4px;padding:5px;background:var(--red-soft);border-radius:999px;margin:0 0 26px}
+.fb-choice label{flex:1;position:relative;cursor:pointer}
+.fb-choice input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.fb-choice span{display:block;text-align:center;padding:11px 16px;border-radius:999px;font:600 15px Inter,sans-serif;color:var(--red-dark);transition:background .25s,color .25s,box-shadow .25s}
+.fb-choice label:hover span{color:var(--red)}
+.fb-choice input:checked+span{background:#fff;color:var(--red);box-shadow:0 6px 16px -8px rgba(125,12,29,.45)}
+.fb-choice input:focus-visible+span{outline:2px solid var(--red);outline-offset:2px}
+.field.fb-consent{flex-direction:row;align-items:flex-start;gap:12px}
+.fb-consent input{width:20px;height:20px;margin:3px 0 0;flex:none;accent-color:var(--red);cursor:pointer}
+.fb-consent label{font-weight:500;cursor:pointer}
+.voices-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.voice{margin:0}
+.voice blockquote{margin:0;font-size:17px;line-height:1.7}
+.voice figcaption{margin-top:16px;font-size:14px;color:var(--grey)}
+.voice figcaption b{display:block;color:var(--ink);font-size:15px}
+@media(max-width:600px){
+  .fb-choice{border-radius:20px}
+  .fb-choice span{border-radius:16px;padding:10px 8px;font-size:14px;line-height:1.35}
+}
+.fb-link{margin:18px 0 0;text-align:center}
+.fb-link .arrow-link{font-size:15px}
